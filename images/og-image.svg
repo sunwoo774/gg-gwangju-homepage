@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0C2C45"/>
+  <circle cx="1000" cy="150" r="240" fill="#1C5D8C" opacity="0.35"/>
+  <circle cx="1030" cy="90" r="34" fill="#FCEBE0" opacity="0.9"/>
+  <path d="M0 460 L120 380 L220 430 L330 350 L430 400 L540 330 L650 380 L760 320 L880 375 L1000 310 L1200 360 L1200 630 L0 630 Z" fill="#1C5D8C" opacity="0.55"/>
+  <path d="M0 500 L140 430 L250 470 L360 400 L470 445 L580 385 L700 430 L820 375 L940 420 L1060 365 L1200 410 L1200 630 L0 630 Z" fill="#123F60"/>
+  <rect x="80" y="150" width="64" height="64" rx="16" fill="#C1653B"/>
+  <svg x="96" y="166" width="32" height="32" viewBox="0 0 24 24">
+    <path d="M12 3c3 3.6 5.2 6.6 5.2 9.3a5.2 5.2 0 0 1-10.4 0C6.8 9.6 9 6.6 12 3Z" fill="#ffffff"/>
+    <circle cx="12" cy="13.6" r="1.7" fill="#1C5D8C"/>
+  </svg>
+  <text x="80" y="300" font-family="Pretendard, -apple-system, sans-serif" font-size="46" font-weight="800" fill="#ffffff">경기도 광주 한일윌로모터펌프</text>
+  <text x="80" y="360" font-family="Pretendard, -apple-system, sans-serif" font-size="46" font-weight="800" fill="#8fd0f0">지하수·배수펌프 출장수리</text>
+  <text x="80" y="420" font-family="Pretendard, -apple-system, sans-serif" font-size="24" fill="#c7d8e3">오포·초월·곤지암·경안동 · 당일 출장 원칙</text>
+  <text x="80" y="560" font-family="Pretendard, -apple-system, sans-serif" font-size="20" fill="#8fa7ba">파워펌프 서비스센터 · 010-4757-3396</text>
+</svg>

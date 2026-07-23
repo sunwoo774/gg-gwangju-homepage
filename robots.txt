@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gg-gwangju-pump.netlify.app/sitemap.xml
